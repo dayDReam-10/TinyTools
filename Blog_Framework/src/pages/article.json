@@ -3,6 +3,7 @@
   "navClass": "",
   "navHref": "index.html",
   "navLabel": "HOME",
+  "friendsLink": "",
   "styles": [
     "assets/css/pages/article.css",
     "assets/css/components/navigation.css"

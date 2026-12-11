@@ -9,7 +9,7 @@ function asset(value,base=dist){
  const file=path.resolve(base,decodeURIComponent(value.split(/[?#]/)[0]));
  if(!file.startsWith(dist+path.sep)||!fs.existsSync(file))throw new Error('Missing or invalid asset: '+value);
 }
-for(const page of ['index.html','Project.html','article.html']){
+for(const page of ['index.html','Project.html','article.html',...(fs.existsSync(path.join(dist,'Friends.html'))?['Friends.html']:[])]){
  const html=fs.readFileSync(path.join(dist,page),'utf8');
  if(/{{[^}]+}}/.test(html))throw new Error('Unresolved template in '+page);
  for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g))asset(m[1]);

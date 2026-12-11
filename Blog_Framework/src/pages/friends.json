@@ -1,0 +1,12 @@
+{
+  "output": "Friends.html",
+  "navClass": "",
+  "navHref": "index.html",
+  "navLabel": "HOME",
+  "styles": [
+    "assets/css/pages/projects.css",
+    "assets/css/components/navigation.css",
+    "assets/css/pages/friends.css"
+  ],
+  "scripts": "<script src=\"assets/js/ambient-rain.js\"></script>"
+}

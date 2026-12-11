@@ -7,6 +7,7 @@ window.siteConfig = {
     avatar: 'assets/images/avatar.svg',
     background: 'assets/images/background.svg',
     effects: { rain: true, parallax: true },
+    friends: [],
     socials: {
         github: 'https://github.com/',
         kanxue: '',

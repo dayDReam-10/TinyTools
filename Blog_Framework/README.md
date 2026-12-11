@@ -28,6 +28,8 @@ npm start
 
 ## 换成自己的内容
 
+友链页面在 config/site.js 的 friends 数组维护，添加、删除和头像设置见 [友链配置](docs/friends.md)。
+
 先编辑 [site.js](config/site.js)，修改昵称、介绍、头像、背景和社交主页。社交地址留空会隐藏对应图标；配置文件是公开文件。
 
 文章放在 `content/posts/`，修改后运行 `npm run build`。书单写在 [books.js](config/books.js)，PDF 放在 `public/assets/books/`。所有图片和 PDF 都需要自行提供。

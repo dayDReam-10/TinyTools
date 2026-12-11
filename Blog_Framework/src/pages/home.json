@@ -3,6 +3,7 @@
   "navClass": "landing-nav",
   "navHref": "Project.html",
   "navLabel": "BLOG",
+  "friendsLink": "",
   "styles": [
     "assets/css/pages/landing.css",
     "assets/css/components/navigation.css"

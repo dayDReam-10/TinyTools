@@ -27,6 +27,7 @@
     const records = typeof notesData !== 'undefined' ? notesData : [];
     const id = new URLSearchParams(location.search).get('id');
     const article = records.find(note => note.idDate === id);
-    document.title = location.pathname.endsWith('/Project.html') ? '文章 | ' + name :
+    document.title = location.pathname.endsWith('/Friends.html') ? 'Friends | ' + name :
+        location.pathname.endsWith('/Project.html') ? '文章 | ' + name :
         article ? article.title + ' | ' + name : name;
 })();
